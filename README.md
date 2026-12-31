@@ -245,7 +245,7 @@ Pages → Connect to Git) with:
 **Gokul GK**
 
 - Live demo: https://studyflow-ai-ck8.pages.dev
-- Repository: add your GitHub repository link here
+- Repository: https://github.com/Mohan567-hub/studyflow-ai
 
 College project, 2026.
 
