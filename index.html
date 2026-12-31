@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#6d4df6" />
+    <meta
+      name="description"
+      content="StudyFlow AI is a smart study planner that builds a personal timetable from your exams, availability, weak topics and energy."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>StudyFlow AI — Smart Study Planner</title>
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('studysync-ai-state-v1');
+          if (raw) {
+            var saved = JSON.parse(raw);
+            if (saved && saved.theme === 'dark') document.documentElement.dataset.theme = 'dark';
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
